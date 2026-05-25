@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ann & Peter Love Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <div class="hero-badge">Ann & Peter</div>
+        <h1>Love that grows every day</h1>
+        <p>Track your journey with beautiful live counters from friends to official couple and now living together.</p>
+      </div>
+      <div class="hero-visual">
+        <div class="heart-group">
+          <span class="heart">♥</span>
+          <span class="heart">♥</span>
+          <span class="heart">♥</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="stats-section">
+        <article class="stat-card" id="officialCard">
+          <span class="stat-label">Official Relationship</span>
+          <strong class="stat-value" id="officialDuration">0 yrs 0 mos 0 days</strong>
+          <span class="stat-meta" id="officialClock">00:00:00</span>
+        </article>
+        <article class="stat-card" id="livingCard">
+          <span class="stat-label">Living Together</span>
+          <strong class="stat-value" id="livingDuration">0 yrs 0 mos 0 days</strong>
+          <span class="stat-meta" id="livingClock">00:00:00</span>
+        </article>
+        <article class="stat-card" id="friendsCard">
+          <span class="stat-label">Started as Friends</span>
+          <strong class="stat-value" id="friendsDuration">0 yrs 0 mos 0 days</strong>
+          <span class="stat-meta" id="friendsClock">00:00:00</span>
+        </article>
+        <article class="stat-card" id="bfgfCard">
+          <span class="stat-label">Bf & Gf Phase</span>
+          <strong class="stat-value" id="bfgfDuration">0 yrs 0 mos 0 days</strong>
+          <span class="stat-meta" id="bfgfClock">00:00:00</span>
+        </article>
+      </section>
+
+      <section class="timeline-section">
+        <h2>Relationship timeline</h2>
+        <div class="timeline-grid">
+          <div class="timeline-card">
+            <span class="timeline-date">2022</span>
+            <h3>Friends first</h3>
+            <p>It all began as friends and the warmest connection grew.</p>
+          </div>
+          <div class="timeline-card">
+            <span class="timeline-date">2023–2024</span>
+            <h3>More than friends</h3>
+            <p>A beautiful stage of exploring love together as boyfriend and girlfriend.</p>
+          </div>
+          <div class="timeline-card">
+            <span class="timeline-date">2025</span>
+            <h3>Officially together</h3>
+            <p>The moment you became official as a loving couple forever.</p>
+          </div>
+          <div class="timeline-card">
+            <span class="timeline-date">11 April 2026</span>
+            <h3>Living together</h3>
+            <p>New home, new memories, and daily love from the same roof.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="editor-section">
+        <h2>Customize your timeline</h2>
+        <p>Update milestone dates below and save them so your counter always tracks the real story.</p>
+        <form id="milestoneForm" class="form-grid">
+          <label>
+            Friends started
+            <input type="date" id="friendsDate" />
+          </label>
+          <label>
+            Bf & Gf phase began
+            <input type="date" id="bfgfDate" />
+          </label>
+          <label>
+            Official couple date
+            <input type="date" id="officialDate" />
+          </label>
+          <label>
+            Living together date
+            <input type="date" id="livingDate" />
+          </label>
+          <button type="submit" class="save-button">Save milestone dates</button>
+        </form>
+        <div class="gallery-panel">
+          <div class="gallery-header">
+            <h3>Memory Gallery</h3>
+            <p>Upload photos from your special moments and preview them here.</p>
+          </div>
+          <label class="upload-card">
+            <span>Choose images</span>
+            <input type="file" id="imageUpload" accept="image/*" multiple />
+          </label>
+          <div id="previewGrid" class="preview-grid"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
