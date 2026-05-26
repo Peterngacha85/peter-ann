@@ -1,26 +1,43 @@
 # Ann & Peter Love Tracker
 
-A simple static website to track your relationship milestones with live counters.
+A MERN-style app with React frontend and Express backend for tracking relationship milestones and uploading memories online.
 
 ## Features
 
-- Live duration counters for:
-  - official relationship
-  - living together
-  - friends phase
-  - boyfriend/girlfriend phase
-- Custom milestone dates saved in browser storage
-- Responsive, polished UI with glowing heart accents
+- React + Vite frontend under `client/`
+- Express + MongoDB backend under `server/`
+- Image uploads saved through Cloudinary
+- Relationship milestone dates persisted in MongoDB
+- Online gallery viewable by anyone with the link
 
-## How to use
+## Local setup
 
-1. Open `index.html` in your browser.
-2. Update the milestone dates in the form.
-3. Click "Save milestone dates".
-4. The page will keep tracking the counters live.
+1. Install dependencies from the root:
 
-## Files
+```bash
+npm install
+npm install --prefix client
+npm install --prefix server
+```
 
-- `index.html` — page structure
-- `styles.css` — visual styling
-- `script.js` — live counter logic and storage
+2. Configure `server/.env` with your MongoDB and Cloudinary values.
+
+3. Run both frontend and backend together:
+
+```bash
+npm run dev
+```
+
+4. Open the frontend at `http://localhost:3000`.
+
+## Notes
+
+- The backend serves API routes on `http://localhost:4000`.
+- The client proxies `/api` requests to the server via Vite.
+- Do not commit `.env` since it contains sensitive credentials.
+
+## Project layout
+
+- `client/` — Vite React frontend
+- `server/` — Express backend with MongoDB and Cloudinary support
+- `.gitignore` — ignores `node_modules`, `.env`, and build folders
